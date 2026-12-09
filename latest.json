@@ -1,15 +1,16 @@
 {
   "schema_version": 1,
   "scope": "frontend",
-  "commit": "d06fd61c388ada01ca43fb6569291b8b003cd84f",
-  "version": "d06fd61c388a",
+  "commit": "fa45b6ef36f75b92b8df6cb9d87cd6339dbd7fef",
+  "headCommit": "fa45b6ef36f75b92b8df6cb9d87cd6339dbd7fef",
+  "version": "fa45b6ef36f7",
   "summary": "有新的界面更新",
   "notes": [
     "推送到主仓库后的界面更新"
   ],
   "package": {
     "url": "https://raw.githubusercontent.com/Gwaky07/OpenVideo-updates/main/frontend.zip",
-    "sha256": "abb2903a48b1220cf0b3fbf71a84a67231ed8962c77537df9edfa0a3bbc701c6",
-    "bytes": 666813
+    "sha256": "a1dc3b45916c3f53c4fca291e08cf422926a3dbf7769fcdb45ea6eb4febe6b8a",
+    "bytes": 682920
   }
 }
